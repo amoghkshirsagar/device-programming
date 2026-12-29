@@ -1,5 +1,13 @@
 # device-programming
 
+###
+Use test-bash-script to get a interface to build and upload files (given it has 755 access)
+###
+
+```bash
+./test-bash-script.sh
+```
+
 ```bash
 # Installs PlatformIO
 python3 -m pip install platformio
