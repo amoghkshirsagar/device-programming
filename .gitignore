@@ -6,6 +6,7 @@
 .vscode/launch.json
 .vscode/ipch/
 manage-my-project.sh
-manage.sh
+# manage-project.sh
 start script.md
 tmp/
+
