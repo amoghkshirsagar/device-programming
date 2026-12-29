@@ -5,6 +5,6 @@
 .vscode/c_cpp_properties.json
 .vscode/launch.json
 .vscode/ipch/
-/home/shared/git/amoghkshirsagar13/device-programming/manage-my-project.sh
-/home/shared/git/amoghkshirsagar13/device-programming/manage.sh
-/home/shared/git/amoghkshirsagar13/device-programming/start script.md
+manage-my-project.sh
+manage.sh
+start script.md
